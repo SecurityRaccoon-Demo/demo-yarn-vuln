@@ -7,7 +7,7 @@
   "dependencies": {
     "json5": "2.2.1",
     "lodash": "4.17.20",
-    "minimist": "1.2.5",
+    "minimist": "1.2.6",
     "semver": "7.3.7",
     "ws": "7.4.5"
   }
