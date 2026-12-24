@@ -5,6 +5,7 @@
   "description": "Intentionally vulnerable demo for Raccoon yarn lockfile fix PRs. Do not deploy.",
   "main": "index.js",
   "dependencies": {
+    "json5": "2.2.1",
     "lodash": "4.17.20",
     "minimist": "1.2.5",
     "semver": "7.3.7",
